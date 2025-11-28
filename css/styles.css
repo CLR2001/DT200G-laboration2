@@ -62,8 +62,7 @@ nav img{
 }
 
 nav a{
-  display: block;
-  width: fit-content;
+  display: flex;
   white-space: nowrap;
 }
 
