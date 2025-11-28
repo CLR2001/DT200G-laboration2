@@ -216,8 +216,7 @@ main ul li{
 }
 
 .imgAndTitle{
-  display: flex;
-  flex-direction: column;
+  display: grid;
   text-shadow: 0 2px 2px rgba(0, 0, 0, 0.2);
 }
 
@@ -293,6 +292,7 @@ margin: 0;
 
 footer img{
   height: 5rem;
+  width: auto;
 }
 
 @media (min-width: 1200px){
